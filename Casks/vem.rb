@@ -1,6 +1,6 @@
 cask 'vem' do
-  version '0.2.0'
-  sha256 'bda4121682595386b8e95cfd007418a59c0a79277ecd91ed6994dcd10f1d56f0'
+  version '0.3.0'
+  sha256 '8bc74d4de0eb28b70d6da7b6b37c2fd58bd691912c107dc8bd5949d6178fe68d'
 
   url "https://github.com/rcmdnk/VEM/releases/download/v#{version}/VEM-v#{version}.zip"
   name 'VEM'
